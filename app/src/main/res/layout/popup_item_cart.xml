@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="90dp"
+    android:paddingVertical="8dp"
+    android:paddingHorizontal="12dp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+
+    android:background="@android:color/white">
+
+    <FrameLayout
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:clipToOutline="true"
+        android:background="@drawable/bg_img_border">
+
+        <!-- Ảnh sản phẩm -->
+        <ImageView
+            android:id="@+id/imgProduct"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+        android:src="@drawable/anh1"
+        android:clipToOutline="true"/>
+    </FrameLayout>
+
+
+
+    <!-- Thông tin sản phẩm -->
+<LinearLayout
+android:layout_width="0dp"
+android:layout_height="match_parent"
+android:layout_weight="1"
+android:orientation="vertical"
+android:gravity="center_vertical">
+
+<TextView
+    android:id="@+id/tvProductName"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Áo nhung tay dài Charm Top"
+    android:textStyle="bold"
+    android:textSize="14sp"
+    android:textColor="#222" />
+
+<TextView
+    android:id="@+id/tvProductDetail"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Màu sắc: Trắng ngà - Size: XL"
+    android:textSize="12sp"
+    android:textColor="#666"
+    android:layout_marginTop="2dp" />
+
+<!-- Hàng nút tăng giảm số lượng + giá -->
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="8dp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal">
+
+    <!-- Nhóm tăng giảm số lượng -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <ImageButton
+            android:id="@+id/btnMinus"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:background="@drawable/bg_round_gray"
+            android:src="@drawable/minussign"
+            android:scaleType="centerInside"
+            android:padding="8dp" />
+
+        <TextView
+            android:id="@+id/tvQuantity"
+            android:layout_width="40dp"
+            android:layout_height="wrap_content"
+            android:text="1"
+            android:textSize="15sp"
+            android:gravity="center"
+            android:textColor="#000" />
+
+        <ImageButton
+            android:id="@+id/btnPlus"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:background="@drawable/bg_round_gray"
+            android:src="@drawable/ic_plus"
+            android:scaleType="centerInside"
+            android:padding="4dp" />
+    </LinearLayout>
+
+    <!-- Giá sản phẩm (chỉ hiển thị giá bán, không nhân số lượng) -->
+    <TextView
+        android:id="@+id/tvProductPrice"
+        android:layout_width="80dp"
+    android:layout_height="wrap_content"
+    android:text="890.000đ"
+    android:textColor="#C62828"
+    android:textStyle="bold"
+    android:textSize="14sp"
+    android:layout_marginStart="12dp"
+    android:gravity="end"
+    android:ellipsize="none"
+    android:scrollHorizontally="false" />
+</LinearLayout>
+</LinearLayout>
+    </LinearLayout>

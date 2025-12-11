@@ -1,0 +1,94 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="@android:color/white">
+
+    <!-- Header với nút X -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingBottom="12dp">
+
+        <!-- “Giỏ hàng” -->
+        <TextView
+            android:id="@+id/tvCartTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Giỏ hàng"
+            android:layout_marginLeft="120dp"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#222"/>
+
+        <!-- Số loại sản phẩm -->
+        <TextView
+            android:id="@+id/tvCartCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=" (0)"
+            android:textSize="16sp"
+            android:textColor="#C62828"
+            android:textStyle="bold"
+            android:layout_marginStart="4dp"/>
+
+        <!-- Khoảng trống đẩy nút X sang phải -->
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1"/>
+
+        <!-- Nút X -->
+        <ImageButton
+            android:id="@+id/btnClose"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_close"
+            android:contentDescription="Đóng"/>
+    </LinearLayout>
+
+    <!-- RecyclerView danh sách sản phẩm -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvCartDetail"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <!-- Tổng tiền -->
+    <TextView
+        android:id="@+id/tvCartTotal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tổng cộng: 0đ"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#C62828"
+        android:gravity="end"
+        android:paddingTop="8dp"
+        android:paddingBottom="12dp"/>
+
+    <!-- Nút Tiếp tục mua hàng -->
+    <Button
+        android:id="@+id/btnContinueShopping"
+        android:layout_width="209dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:backgroundTint="@android:color/darker_gray"
+        android:drawableStart="@drawable/ic_back"
+        android:gravity="center_vertical|start"
+        android:text=" ← Tiếp tục mua hàng"
+        android:textColor="#222" />
+
+    <!-- Nút Đặt hàng -->
+    <Button
+        android:id="@+id/btnOrder"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Đặt hàng"
+        android:textColor="@android:color/white"
+        android:backgroundTint="@color/black"/>
+</LinearLayout>

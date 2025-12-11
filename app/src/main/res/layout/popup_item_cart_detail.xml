@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingVertical="8dp"
+    android:paddingHorizontal="12dp"
+    android:orientation="horizontal"
+    android:gravity="center_vertical">
+
+    <!-- Ảnh sản phẩm -->
+    <ImageView
+        android:id="@+id/imgProduct"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/anh1"
+        android:background="@drawable/bg_img_border"
+        android:layout_marginEnd="10dp"/>
+
+    <!-- Thông tin sản phẩm + số lượng -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvProductName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Áo nhung tay dài Charm Top"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:textColor="#222"/>
+
+        <TextView
+            android:id="@+id/tvProductDetail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Màu sắc: Trắng ngà - Size: XL"
+            android:textSize="12sp"
+            android:textColor="#666"
+            android:layout_marginTop="2dp"/>
+
+        <!-- Số lượng -->
+        <!-- Nhóm tăng giảm số lượng -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <ImageButton
+                android:id="@+id/btnMinus"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:background="@drawable/bg_round_gray"
+                android:src="@drawable/minussign"
+                android:scaleType="centerInside"
+                android:padding="8dp" />
+
+            <TextView
+                android:id="@+id/tvQuantity"
+                android:layout_width="40dp"
+                android:layout_height="wrap_content"
+                android:text="1"
+                android:textSize="15sp"
+                android:gravity="center"
+                android:textColor="#000" />
+
+            <ImageButton
+                android:id="@+id/btnPlus"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:background="@drawable/bg_round_gray"
+                android:src="@drawable/ic_plus"
+                android:scaleType="centerInside"
+                android:padding="4dp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Nút Xóa -->
+    <ImageButton
+        android:id="@+id/btnDelete"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:background="@drawable/bg_round_gray"
+        android:src="@drawable/ic_delete"
+        android:contentDescription="Xóa"/>
+</LinearLayout>
